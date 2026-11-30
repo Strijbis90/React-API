@@ -15,3 +15,9 @@
 .yellow { color: #b8860b; }
 .purple { color: purple; }
 .black { color: black; }
+
+.country-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
